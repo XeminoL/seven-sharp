@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Sharp: cook several dishes and have them all ready on time</title>
+<meta name="description" content="Pick your dishes and the time you want to eat. Seven Sharp tells you when to start and what to do next, so everything reaches the table together.">
+<meta property="og:title" content="Seven Sharp">
+<meta property="og:description" content="Pick your dishes and the time you want to eat. It tells you when to start.">
+<meta property="og:image" content="https://xeminol.github.io/seven-sharp/card.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1d3f8f">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="app.webmanifest">
+<link rel="stylesheet" href="kitchen.css">
+</head>
+<body>
+<main id="planning">
+<header>
+<h1>Seven Sharp</h1>
+<p>Several dishes, one cook, all of it hot when people sit down.</p>
+</header>
+
+<form id="order" autocomplete="off">
+<p class="sentence">
+<label>We eat at <input type="time" id="hour" value="19:00" required></label>
+<label>with <select id="cooks"><option value="1">one cook</option><option value="2">two cooks</option></select></label>
+<label>and <select id="burners"><option value="1">one ring</option><option value="2">two rings</option><option value="3">three rings</option><option value="4" selected>four rings</option><option value="5">five rings</option></select> on the stove.</label>
+</p>
+<ul id="chosen" aria-label="Dishes on the menu"></ul>
+<details id="shelf">
+<summary>Add a dish</summary>
+<div id="dishes"></div>
+<p><button type="button" id="own">Paste a recipe of your own</button></p>
+</details>
+</form>
+
+<section id="answer" aria-live="polite">
+<p class="start">Start at <strong id="start">--:--</strong></p>
+<p id="odds">Laying out the evening...</p>
+<p id="past" hidden></p>
+<p class="buttons"><button type="button" id="cook">Start cooking</button> <button type="button" id="watch" class="quiet">Watch an evening go by</button></p>
+</section>
+
+<section id="plan">
+<div id="score" tabindex="0" role="group" aria-label="The evening, dish by dish"></div>
+<p class="key"><span class="key-hands">your hands</span><span class="key-alone">cooks by itself</span><span class="key-you">where you are</span></p>
+<p id="told" aria-live="polite"></p>
+</section>
+
+<section id="sooner">
+<h2>Want to eat sooner?</h2>
+<ul id="deals"></ul>
+<p id="useless"></p>
+</section>
+
+<section id="sheet">
+<h2>What you will be doing</h2>
+<ol id="jobs"></ol>
+</section>
+
+<footer><a href="about.html">How it knows</a> <a href="privacy.html">Privacy</a> <a href="https://github.com/XeminoL/seven-sharp">Code</a></footer>
+</main>
+
+<main id="cooking" hidden>
+<header class="bar"><button type="button" id="leave" class="quiet">Back to the plan</button><p id="now">--:--</p></header>
+<p id="heading" aria-live="polite"></p>
+<div id="cards"></div>
+<section id="alone"><h2>Cooking by itself</h2><ul id="timers"></ul></section>
+<p id="after"></p>
+</main>
+
+<dialog id="paste">
+<form method="dialog">
+<h2>Your recipe</h2>
+<div id="pasting">
+<label for="text">Paste the whole thing, ingredients and method.</label>
+<textarea id="text" rows="12" spellcheck="false"></textarea>
+<p id="trouble" role="alert"></p>
+<p class="buttons"><button type="button" id="read">Read it</button> <button value="cancel" class="quiet">Cancel</button></p>
+</div>
+<div id="checking" hidden>
+<p>This is how I read it. Change the minutes where your kitchen knows better.</p>
+<div id="steps"></div>
+<p class="buttons"><button type="button" id="keep">Put it on the menu</button> <button type="button" id="again" class="quiet">Paste again</button></p>
+</div>
+</form>
+</dialog>
+<noscript><p>Seven Sharp works out the plan in your browser, so it needs JavaScript.</p></noscript>
+<script type="module" src="room/main.js"></script>
+</body>
+</html>

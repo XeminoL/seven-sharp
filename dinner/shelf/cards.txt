@@ -1,0 +1,183 @@
+Roast chicken | roast, main | stays good 15
+heat | Heat the oven to 200 °C. | oven 200, 12-15 min
+rub | Rub the chicken all over with oil, salt and pepper. | hands, season 5
+roast | Put the chicken in the oven. | oven 200, 70-85 min | heat rub
+rest | Take the chicken out and let it rest under foil. | wait 15-20 min | roast!
+carve | Carve the chicken. | hands, cut 8 | rest
+
+Roast potatoes | roast, side | stays good 5
+heat | Heat the oven to 200 °C. | oven 200, 12-15 min
+peel | Peel the potatoes. | hands, peel 8 | | peeled potatoes
+cut | Cut the potatoes into chunks. | hands, cut 8 | peel | peeled potatoes
+boil | Bring the potatoes to the boil in salted water. | burner 10-13 min | cut
+parboil | Let the potatoes simmer. | burner 7-9 min | boil!
+shake | Drain the potatoes and shake them in the pan until the edges go rough. | hands, drain 1, stir 1 | parboil!
+oil | Toss them in oil and spread them on a tray. | hands, mix 1, spread 2 | shake
+roast | Roast the potatoes. | oven 200, 40-50 min | heat oil
+serve | Salt the potatoes and tip them into a bowl. | hands, season 1, transfer 1 | roast!
+
+Yorkshire puddings | roast, side | stays good 3
+heat | Heat the oven to 210 °C. | oven 210, 12-15 min
+batter | Whisk the flour, eggs and milk until smooth. | hands, measure 2, whisk 3
+stand | Let the batter stand. | wait 20-40 min | batter
+fat | Put a little oil in each hole of the tin and heat it in the oven. | oven 210, 8-10 min | heat
+pour | Pour the batter into the smoking hot tin. | hands, pour 3 | stand fat!
+bake | Bake without opening the door. | oven 210, 20-25 min | pour!
+lift | Lift the puddings out of the tin. | hands, transfer 2 | bake!
+
+Onion gravy | roast, sauce | stays good 40
+slice | Slice two onions. | hands, peel 2, slice 2 | | sliced onions
+fry | Fry the onions gently until golden, stirring now and then. | hands, 8-12 min | slice
+flour | Stir in a spoon of flour, then the stock. | hands, stir 2, pour 2 | fry!
+simmer | Let the gravy simmer. | burner 10-15 min | flour!
+
+Buttered green beans | side, green | stays good 5
+trim | Trim the beans. | hands, cut 5 | | trimmed beans
+water | Bring a pan of salted water to the boil. | burner 7-10 min
+boil | Boil the beans. | burner 4-6 min | trim water
+butter | Drain the beans and toss them with butter. | hands, drain 1, mix 1 | boil!
+
+Glazed carrots | side | stays good 8
+peel | Peel the carrots. | hands, peel 5 | | peeled carrots
+slice | Slice the carrots. | hands, slice 5 | peel | peeled carrots
+simmer | Simmer the carrots with butter, sugar and a splash of water, lid on. | burner 10-12 min | slice
+glaze | Take the lid off and shake the pan until the carrots shine. | hands, 3-4 min | simmer!
+
+Mashed potatoes | side | stays good 12
+peel | Peel the potatoes. | hands, peel 6 | | peeled potatoes
+cut | Cut the potatoes into even pieces. | hands, cut 6 | peel | peeled potatoes
+boil | Bring the potatoes to the boil in salted water. | burner 10-13 min | cut
+simmer | Simmer until a knife slides through. | burner 12-16 min | boil!
+mash | Drain, then mash with butter and warm milk. | hands, drain 1, mix 4 | simmer!
+
+Meatballs in tomato sauce | main | stays good 20
+chop | Chop an onion and two cloves of garlic. | hands, peel 2, chop 2 | | chopped onion and garlic
+mix | Mix the mince with breadcrumbs, an egg and half the onion. | hands, crack 1, mix 3 | chop
+roll | Roll the mixture into balls. | hands, roll 16 | mix
+brown | Brown the meatballs on all sides. | hands, 7-9 min | roll
+sauce | Add the rest of the onion, then the tomatoes. | hands, add 3 | brown! chop
+simmer | Let the meatballs simmer in the sauce. | burner 20-25 min | sauce!
+
+Spaghetti | side | stays good 3
+water | Bring a big pan of salted water to the boil. | burner 11-14 min
+boil | Boil the spaghetti. | burner 9-11 min | water
+drain | Drain the spaghetti. | hands, drain 1 | boil!
+
+Garlic bread | side | stays good 6
+heat | Heat the oven to 190 °C. | oven 190, 12-15 min
+butter | Crush the garlic into soft butter. | hands, peel 3, mince 1, mix 1 | | garlic butter
+fill | Slit the loaf and butter every cut. | hands, cut 3, spread 8 | butter
+bake | Bake the loaf in foil. | oven 190, 13-16 min | heat fill
+open | Unwrap the bread and cut it up. | hands, cut 3 | bake!
+
+Baked salmon | main | stays good 6
+heat | Heat the oven to 190 °C. | oven 190, 12-15 min
+season | Lay the salmon on a tray with lemon, oil and salt. | hands, slice 1, place 4, season 2
+bake | Bake the salmon. | oven 190, 13-17 min | heat season
+plate | Lift the salmon onto a dish. | hands, transfer 2 | bake!
+
+Tomato soup | starter, soup | stays good 60
+chop | Chop an onion, a carrot and two cloves of garlic. | hands, peel 3, chop 4 | | chopped onion and carrot
+soften | Soften the vegetables in oil, stirring. | hands, 6-8 min | chop
+tomatoes | Add the tomatoes and stock. | hands, pour 2, stir 1 | soften!
+simmer | Let the soup simmer. | burner 18-22 min | tomatoes!
+blend | Blend the soup until smooth. | hands, 2-3 min | simmer
+
+Green salad | side, cold | stays good 45
+wash | Wash and dry the leaves. | hands, rinse 3 | | washed leaves
+cut | Slice the cucumber and tomatoes. | hands, slice 4
+dressing | Shake oil, vinegar, mustard and salt in a jar. | hands, measure 3, mix 1 | | a bottle of dressing
+toss | Toss the salad with the dressing. | hands, mix 1 | wash cut dressing
+
+Coleslaw | side, cold | stays good 240
+shred | Shred half a cabbage. | hands, slice 6 | | shredded cabbage
+grate | Peel and grate two carrots. | hands, peel 2, grate 2 | | grated carrot
+mix | Mix the cabbage and carrot with mayonnaise and vinegar. | hands, add 3, mix 1 | shred grate
+
+Steamed rice | rice, side | stays good 30
+rinse | Rinse the rice until the water runs clear. | hands, rinse 3
+boil | Bring the rice and water to the boil. | burner 6-8 min | rinse
+steam | Turn the heat right down, put the lid on and leave it. | burner 11-13 min | boil!
+rest | Take it off the heat, lid still on. | wait 8-12 min | steam!
+
+Chicken curry | main, rice | stays good 40
+chop | Chop two onions. | hands, peel 2, chop 3 | | chopped onions
+ginger | Mince the garlic and ginger. | hands, peel 4, mince 1 | | garlic and ginger paste
+chicken | Cut the chicken into pieces. | hands, cut 8 | | diced chicken
+onions | Fry the onions until brown, stirring. | hands, 8-11 min | chop
+spices | Add the garlic, ginger and spices and stir for a minute. | hands, add 2, stir 2 | onions! ginger
+brown | Add the chicken and turn it until sealed. | hands, 4-6 min | spices! chicken
+simmer | Add the tomatoes and let it simmer. | burner 25-30 min | brown!
+
+Lentil dal | main, side, rice | stays good 60
+rinse | Rinse the lentils. | hands, rinse 2
+boil | Bring the lentils to the boil with turmeric. | burner 8-10 min | rinse
+simmer | Simmer until the lentils fall apart. | burner 20-25 min | boil!
+slice | Slice the garlic and chilli. | hands, peel 3, slice 2 | | sliced garlic
+sizzle | Sizzle the garlic, chilli and cumin in butter. | hands, 2-3 min | slice
+pour | Pour the sizzling butter over the lentils. | hands, pour 1, stir 1 | sizzle! simmer
+
+Cucumber raita | side, cold | stays good 120
+grate | Peel and grate the cucumber. | hands, peel 1, grate 1
+mix | Stir the cucumber into the yogurt with mint and salt. | hands, chop 1, add 2, mix 1 | grate
+
+Caramel pork and eggs | Tết, main, rice | stays good 90
+cut | Cut the pork belly into big cubes. | hands, cut 8 | | cubed pork
+marinate | Mix the pork with fish sauce, sugar, garlic and shallot. | hands, peel 3, mince 1, mix 2 | cut
+sit | Let the pork sit in the marinade. | wait 20-40 min | marinate
+eggs | Boil the eggs. | burner 10-12 min
+shell | Peel the eggs. | hands, peel 6 | eggs
+caramel | Melt sugar until it turns amber. | hands, 4-6 min
+brown | Turn the pork in the caramel. | hands, 4-6 min | caramel! sit
+simmer | Add coconut water and let it simmer. | burner 55-70 min | brown!
+finish | Add the eggs and keep simmering. | burner 15-20 min | simmer! shell
+
+Sour fish soup | Tết, soup, rice | stays good 10
+cut | Slice the pineapple, tomatoes and okra. | hands, slice 6 | | sliced pineapple
+fish | Rub the fish with fish sauce and pepper. | hands, season 2, place 2
+stock | Bring the water to the boil with tamarind. | burner 9-12 min
+poach | Poach the fish in the broth. | burner 7-9 min | stock fish
+veg | Add the pineapple and vegetables. | hands, add 3 | poach! cut
+finish | Simmer for a moment. | burner 2-3 min | veg!
+herbs | Scatter the herbs and ladle it out. | hands, chop 1, transfer 1 | finish!
+
+Morning glory with garlic | Tết, green, rice | stays good 3
+pick | Pick over and wash the stems. | hands, cut 4, rinse 3 | | washed greens
+garlic | Peel and smash the garlic. | hands, peel 4, chop 1 | | chopped garlic
+water | Bring a pan of water to the boil. | burner 7-10 min
+blanch | Blanch the greens and drain them. | hands, 1-2 min | water pick
+fry | Fry the garlic, then toss the greens over a high heat. | hands, 3-4 min | blanch garlic
+
+Fried spring rolls | Tết, main | stays good 8
+soak | Soak the noodles and mushrooms. | wait 15-25 min
+chop | Shred the carrot and chop the onion. | hands, peel 2, grate 1, chop 2 | | shredded carrot
+mix | Chop the noodles and mix them into the pork with the vegetables. | hands, chop 1, add 4, mix 2 | soak chop
+roll | Roll the filling up in rice paper. | hands, roll 20 | mix | ready-rolled spring rolls
+fry | Fry the rolls in batches until crisp. | hands, 14-18 min | roll
+
+Dipping sauce | Tết, sauce, cold | stays good 240
+mix | Stir fish sauce, sugar, lime juice and water together. | hands, measure 4, stir 1
+garlic | Mince the garlic and chilli into it. | hands, peel 2, mince 1 | mix
+
+Beef stir-fry | main, rice | stays good 3
+slice | Slice the beef thinly. | hands, slice 5 | | sliced beef
+marinade | Mix the beef with soy sauce and cornflour. | hands, measure 2, mix 1 | slice
+veg | Cut the peppers and spring onions. | hands, slice 5 | | cut peppers
+garlic | Mince the garlic and ginger. | hands, peel 3, mince 1 | | garlic and ginger paste
+beef | Sear the beef in a very hot pan and take it out. | hands, 3-4 min | marinade
+toss | Fry the vegetables and garlic, then put the beef back. | hands, 4-5 min | beef! veg garlic
+
+Fruit crumble | pudding | stays good 40
+heat | Heat the oven to 190 °C. | oven 190, 12-15 min
+fruit | Peel and slice the apples. | hands, peel 5, slice 5 | | sliced apples
+rub | Rub butter into the flour, sugar and oats. | hands, measure 3, mix 5 | | crumble mix
+top | Put the fruit in a dish and cover it with the crumble. | hands, transfer 1, spread 2 | fruit rub
+bake | Bake until golden. | oven 190, 35-42 min | heat top
+
+Brownies | pudding | stays good 240
+heat | Heat the oven to 180 °C. | oven 180, 12-15 min
+melt | Melt the butter and chocolate, stirring. | hands, 4-5 min
+beat | Beat in the sugar and eggs, then fold in the flour. | hands, measure 2, crack 3, whisk 2, mix 1 | melt
+tin | Scrape the mixture into a lined tin. | hands, cut 1, transfer 1 | beat
+bake | Bake the brownies. | oven 180, 23-27 min | heat tin
+cool | Let them cool in the tin. | wait 30-60 min | bake

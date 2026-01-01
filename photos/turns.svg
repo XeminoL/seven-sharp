@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 470" font-family="Gill Sans, Gill Sans MT, Candara, Trebuchet MS, sans-serif">
+<title>Four recipes that all want your hands at once, and the same four laid out so they take turns</title>
+<rect width="1100" height="470" fill="#1d3f8f"/>
+<defs><pattern id="alone" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M0 0V8" stroke="#efe9da" stroke-width="1.6" opacity="0.6"/></pattern></defs>
+<text x="140" y="146" font-size="21" text-anchor="end" fill="#efe9da">meatballs</text>
+<text x="140" y="211" font-size="21" text-anchor="end" fill="#efe9da">spaghetti</text>
+<text x="140" y="276" font-size="21" text-anchor="end" fill="#efe9da">garlic bread</text>
+<text x="140" y="341" font-size="21" text-anchor="end" fill="#efe9da">salad</text>
+<text x="160" y="66" font-size="28" text-anchor="start" fill="#efe9da">What the recipes ask for</text>
+<text x="660" y="66" font-size="28" text-anchor="start" fill="#efe9da">What you can do</text>
+<rect x="160" y="120" width="127" height="38" fill="#efe9da"/>
+<rect x="291" y="121" width="145" height="36" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<rect x="440" y="120" width="57" height="38" fill="#efe9da"/>
+<rect x="291" y="186" width="135" height="36" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<rect x="430" y="185" width="67" height="38" fill="#efe9da"/>
+<rect x="330" y="250" width="87" height="38" fill="#efe9da"/>
+<rect x="421" y="251" width="45" height="36" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<rect x="470" y="250" width="27" height="38" fill="#efe9da"/>
+<rect x="380" y="315" width="117" height="38" fill="#efe9da"/>
+<rect x="438" y="104" width="62" height="265" fill="none" stroke="#e8583c" stroke-width="5"/>
+<text x="469" y="402" font-size="21" text-anchor="middle" fill="#ffb09c">four places at once</text>
+<rect x="660" y="120" width="97" height="38" fill="#efe9da"/>
+<rect x="851" y="121" width="145" height="36" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<rect x="851" y="186" width="125" height="36" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<rect x="980" y="185" width="25" height="38" fill="#efe9da"/>
+<rect x="760" y="250" width="67" height="38" fill="#efe9da"/>
+<rect x="906" y="251" width="98" height="36" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<rect x="1008" y="250" width="27" height="38" fill="#efe9da"/>
+<rect x="850" y="315" width="97" height="38" fill="#efe9da"/>
+<path d="M660 166H758V296H848V361H980V231H1007V296H1036" fill="none" stroke="#e8583c" stroke-width="5" stroke-linejoin="round"/>
+<text x="850" y="402" font-size="21" text-anchor="middle" fill="#ffb09c">one pair of hands, one thing at a time</text>
+<path d="M506 96V372" stroke="#efe9da" stroke-width="4"/>
+<path d="M1044 96V372" stroke="#efe9da" stroke-width="4"/>
+<rect x="160" y="428" width="34" height="22" fill="#efe9da"/>
+<text x="206" y="448" font-size="19" text-anchor="start" fill="#efe9da">needs you</text>
+<rect x="321" y="429" width="32" height="20" fill="url(#alone)" stroke="#efe9da" stroke-width="1.6"/>
+<text x="366" y="448" font-size="19" text-anchor="start" fill="#efe9da">cooks by itself</text>
+</svg>

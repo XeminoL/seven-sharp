@@ -1,0 +1,32 @@
+{
+  "seconds": {
+    "add": 31,
+    "chop": 71,
+    "crack": 43,
+    "cut": 40,
+    "drain": 70,
+    "grate": 71,
+    "measure": 43,
+    "mince": 133,
+    "mix": 37,
+    "peel": 51,
+    "place": 26,
+    "pour": 27,
+    "rinse": 29,
+    "roll": 30,
+    "season": 23,
+    "slice": 62,
+    "spread": 28,
+    "stir": 30,
+    "transfer": 29,
+    "whisk": 64,
+    "other": 35
+  },
+  "spread": [
+    0.34,
+    0.84,
+    2.95
+  ],
+  "dayToDay": 0.25,
+  "between": 10
+}

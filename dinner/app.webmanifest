@@ -1,0 +1,10 @@
+{
+  "name": "Seven Sharp",
+  "short_name": "Seven Sharp",
+  "description": "Several dishes, one cook, all of it hot when people sit down.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#efe9da",
+  "theme_color": "#1d3f8f",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
