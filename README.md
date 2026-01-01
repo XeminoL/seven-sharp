@@ -10,7 +10,7 @@ Paste in your own recipes too. Once it is open it keeps working without internet
 
 <p align="center"><img src="photos/turns.svg" width="720" alt="Four recipes that all want your hands at once, and the same four taking turns"></p>
 
-<p align="center">To run it at home, type this and open <a href="http://localhost:8000">localhost:8000</a>.</p>
+<p align="center">It is open at <a href="https://xeminol.github.io/seven-sharp/">xeminol.github.io/seven-sharp</a>. To run your own copy, type this and go to <a href="http://localhost:8000">localhost:8000</a>.</p>
 
 <div align="center">
 
